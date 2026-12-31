@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f4">
+<title>A little something for Anjuuu 💌</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:grid;place-items:center;padding:18px;background:linear-gradient(145deg,#fff7f5,#fce1eb);font-family:Georgia,serif;color:#713e50}
+.card{position:relative;overflow:hidden;text-align:center;width:min(100%,520px);min-height:580px;padding:30px 22px;border:1px solid #f4d5df;border-radius:28px;background:linear-gradient(155deg,#fff5f5,#ffe4ec 55%,#f9dce9);box-shadow:0 18px 55px #874a5b18}
+.tiny{font:10px Arial,sans-serif;letter-spacing:3px;color:#a66a7e}
+h1{font-size:clamp(34px,9vw,46px);font-style:italic;margin:12px 0 6px}
+.sub{font-size:14px;color:#986a79;margin:12px 0 25px;font-style:italic}
+.heart{position:absolute;opacity:.35;animation:float 5s ease-in-out infinite;pointer-events:none}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-8deg)}50%{transform:translateY(-20px) rotate(12deg)}}
+.seal{background:#b65b79;border-radius:50%;width:66px;height:66px;margin:24px auto 0;display:grid;place-items:center;color:white;font-size:29px;box-shadow:0 4px 14px #a94e6e40}
+button{cursor:pointer;transition:transform .2s,background .2s}
+button:active{transform:scale(.96)}
+.primary{background:#a94e6e;color:white;border:0;border-radius:30px;padding:14px 22px;font:600 13px Arial,sans-serif;box-shadow:0 5px 14px #b66b8050}
+.secondary{border:1px solid #c78b9d;background:#fff8f8;color:#854b60;border-radius:24px;padding:12px 17px;font:12px Arial,sans-serif}
+.letter{background:#fffdf9;border:1px solid #f0d6d9;border-radius:13px;padding:23px 20px;box-shadow:0 8px 25px #874a5b15;text-align:left;line-height:1.8;font-size:15px;margin-top:15px}
+.hidden{display:none!important}
+.fade{animation:in .55s ease both}
+@keyframes in{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:translateY(0)}}
+.spark{position:absolute;pointer-events:none;animation:pop 1.5s ease forwards;font-size:20px}
+@keyframes pop{0%{opacity:1;transform:translateY(0) scale(.5)}100%{opacity:0;transform:translateY(-130px) scale(1.5)}}
+footer{margin-top:30px;font:10px Arial,sans-serif;letter-spacing:2px;color:#b07c8d}
+@media(max-width:390px){.card{padding:25px 16px}.letter{font-size:14px;padding:19px 16px}}
+</style>
+</head>
+<body>
+<main class="card" id="love">
+<div class="heart" style="top:75px;left:8%;font-size:25px">♡</div>
+<div class="heart" style="top:160px;right:8%;font-size:32px;animation-delay:1s">♥</div>
+<div class="heart" style="bottom:80px;left:12%;font-size:20px;animation-delay:2s">♡</div>
+<div class="tiny" style="margin-top:10px">A LITTLE NOTE FROM MY HEART</div>
+<div style="font-size:42px;margin:15px 0 4px">♡</div>
+<h1>Hey, Anjuuu!</h1>
+<p class="sub">I made a tiny little corner of the internet just for you.</p>
+
+<section id="intro" class="fade">
+<div class="seal">♥</div>
+<p style="font-size:16px;margin:17px 0 7px">You've got a little love letter waiting...</p>
+<p style="font:12px Arial,sans-serif;color:#a77c89">P.S. No skipping. You're supposed to open it. 🤭</p>
+<button class="primary" id="open">Open my letter 💌</button>
+</section>
+
+<section id="letterSection" class="hidden fade">
+<div class="letter">
+<div style="text-align:center;font-size:23px;margin-bottom:12px">To my favourite human ♡</div>
+Anjuuu,<br><br>
+I don't know how to put everything I feel into words, but I know one thing...<br><br>
+I don't just want the beautiful days with you. I want the ordinary ones too. The silly conversations, random laughs, little arguments, making up, annoying each other and all those tiny moments that make us <i>us</i>.<br><br>
+I know we won't get everything right all the time. But I want us to keep choosing each other, keep understanding each other and keep finding our way back.<br><br>
+<div style="text-align:center;font-size:20px;font-style:italic;color:#a94e6e">I wanna make this work for life, baby. 🫶🏻</div>
+<div style="text-align:right;margin-top:18px;font-size:14px">Yours, with a little extra love ♡</div>
+</div>
+<button class="primary" id="next" style="margin-top:20px">There's one more thing... 👀</button>
+</section>
+
+<section id="finalSection" class="hidden fade">
+<div style="font-size:48px;margin:12px">💗</div>
+<div style="font-size:29px;font-style:italic;font-weight:bold">A little promise?</div>
+<p style="font-size:15px;line-height:1.7;margin:16px 3px">I can't promise we'll never have difficult days. But I can promise that I want to communicate, make efforts, laugh with you and never take the little things for granted.</p>
+<div style="background:#fffaf9;border-radius:15px;padding:17px;margin:18px 0;font-size:17px;font-style:italic">"Not just a beautiful chapter. I want the whole story with you." ♡</div>
+<p style="font:12px Arial,sans-serif;color:#a66a7e">NOW, ONE VERY IMPORTANT QUESTION...</p>
+<div style="font-size:23px;font-weight:bold;font-style:italic;margin:13px 0 18px">Will you keep being my favourite person? 🥺</div>
+<div style="display:flex;gap:10px;justify-content:center;flex-wrap:wrap">
+<button class="primary" id="yes">Always! 💕</button>
+<button class="secondary" id="hug">Sending a hug 🤗</button>
+</div>
+<div id="response" class="hidden fade" style="margin-top:22px;font-size:18px;font-style:italic;line-height:1.6">YAYYY! Come here, you! 🥹❤️<br><span style="font-size:13px">Here's to us, Anjuuu. One day at a time, for a lifetime. 🫶🏻</span></div>
+</section>
+<footer>MADE WITH ♥ JUST FOR YOU</footer>
+</main>
+<script>
+const root=document.getElementById('love');
+function show(id){['intro','letterSection','finalSection'].forEach(x=>document.getElementById(x).classList.add('hidden'));document.getElementById(id).classList.remove('hidden')}
+function pop(){for(let i=0;i<24;i++){let s=document.createElement('span');s.className='spark';s.textContent=['♥','♡','💕','✨'][i%4];s.style.left=(5+Math.random()*90)+'%';s.style.top=(40+Math.random()*45)+'%';root.appendChild(s);setTimeout(()=>s.remove(),1600)}}
+document.getElementById('open').onclick=()=>{show('letterSection');pop()};
+document.getElementById('next').onclick=()=>{show('finalSection');pop()};
+document.getElementById('yes').onclick=()=>{document.getElementById('response').classList.remove('hidden');pop()};
+document.getElementById('hug').onclick=()=>{document.getElementById('response').innerHTML='Biggest virtual hug coming your way! 🤗❤️<br><span style="font-size:13px">And a few extra kisses too. 😚</span>';document.getElementById('response').classList.remove('hidden');pop()};
+</script>
+</body>
+</html>
